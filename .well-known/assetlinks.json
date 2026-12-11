@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.aniworld.app",
+      "sha256_cert_fingerprints": [
+        "B3:93:E2:B1:83:F4:F7:38:36:73:C9:63:54:A4:FB:7D:2D:C0:79:0C:82:20:FF:54:A0:8C:39:16:0F:E5:65:49"
+      ]
+    }
+  }
+]
